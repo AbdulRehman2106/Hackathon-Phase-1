@@ -24,7 +24,9 @@
       "Bash(find . -type f -name \"*.py\" -exec grep -l \"mobile\\\\|qr\\\\|MobileServer\" {} ;)",
       "Bash(gh auth status:*)",
       "Bash(git remote:*)",
-      "Bash(git add .specify/memory/constitution.md .specify/templates/plan-template.md .specify/templates/spec-template.md .specify/templates/tasks-template.md CLAUDE.md .claude/agents/todo-cli-master-agent.md .claude/settings.local.json .env.example .gitignore README.md config/ data/ docs/ history/ pyproject.toml specs/ src/ uv.lock)"
+      "Bash(git add .specify/memory/constitution.md .specify/templates/plan-template.md .specify/templates/spec-template.md .specify/templates/tasks-template.md CLAUDE.md .claude/agents/todo-cli-master-agent.md .claude/settings.local.json .env.example .gitignore README.md config/ data/ docs/ history/ pyproject.toml specs/ src/ uv.lock)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ]
   }
 }
