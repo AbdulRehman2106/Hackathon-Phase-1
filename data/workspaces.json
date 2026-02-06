@@ -1,0 +1,94 @@
+{
+  "workspaces": [
+    {
+      "id": "demo-team-1",
+      "name": "Demo Team",
+      "description": "Testing",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2025-12-31T21:52:25.040354",
+      "settings": {}
+    },
+    {
+      "id": "demo-team-2",
+      "name": "Demo Team",
+      "description": "Testing",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2025-12-31T21:53:38.161330",
+      "settings": {}
+    },
+    {
+      "id": "test-team-3",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T21:15:16.261683",
+      "settings": {}
+    },
+    {
+      "id": "test-team-4",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T21:25:25.553691",
+      "settings": {}
+    },
+    {
+      "id": "test-team-5",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T21:50:37.002696",
+      "settings": {}
+    },
+    {
+      "id": "test-team-6",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T21:57:44.599237",
+      "settings": {}
+    },
+    {
+      "id": "test-team-7",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T22:01:19.811662",
+      "settings": {}
+    },
+    {
+      "id": "test-team-8",
+      "name": "Test Team",
+      "description": "Testing workspace",
+      "owner_id": "testuser",
+      "members": [
+        "testuser"
+      ],
+      "created_at": "2026-01-01T22:04:58.424243",
+      "settings": {}
+    }
+  ],
+  "invites": [],
+  "next_invite_id": 1
+}

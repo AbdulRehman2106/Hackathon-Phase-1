@@ -1,0 +1,61 @@
+{
+  "active_challenges": [
+    {
+      "id": "morning_momentum_20260101",
+      "title": "Morning Momentum",
+      "description": "Complete 3 tasks today",
+      "difficulty": "easy",
+      "xp_reward": 50,
+      "requirements": {
+        "tasks_completed_today": 3
+      },
+      "expires_at": "2026-01-01T23:59:59.760627"
+    },
+    {
+      "id": "communicator_20260101",
+      "title": "Communicator",
+      "description": "Add 5 comments today",
+      "difficulty": "medium",
+      "xp_reward": 80,
+      "requirements": {
+        "comments_today": 5
+      },
+      "expires_at": "2026-01-01T23:59:59.760627"
+    },
+    {
+      "id": "marathon_20260101",
+      "title": "Marathon",
+      "description": "Complete 5 tasks and 3 habits",
+      "difficulty": "hard",
+      "xp_reward": 180,
+      "requirements": {
+        "tasks_completed_today": 5,
+        "habits_completed_today": 3
+      },
+      "expires_at": "2026-01-01T23:59:59.760627"
+    }
+  ],
+  "user_challenges": [
+    {
+      "challenge_id": "morning_momentum_20260101",
+      "user_id": "testuser",
+      "progress": 0,
+      "completed": false,
+      "completed_at": null
+    },
+    {
+      "challenge_id": "communicator_20260101",
+      "user_id": "testuser",
+      "progress": 0,
+      "completed": false,
+      "completed_at": null
+    },
+    {
+      "challenge_id": "marathon_20260101",
+      "user_id": "testuser",
+      "progress": 0,
+      "completed": false,
+      "completed_at": null
+    }
+  ]
+}

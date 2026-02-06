@@ -1,0 +1,63 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T21:15:16.291587"
+    },
+    {
+      "id": 2,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T21:25:25.604200"
+    },
+    {
+      "id": 3,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T21:50:37.029366"
+    },
+    {
+      "id": 4,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T21:57:44.621301"
+    },
+    {
+      "id": 5,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T22:01:19.833495"
+    },
+    {
+      "id": 6,
+      "user_id": "testuser",
+      "amount": 100,
+      "reason": "Test XP",
+      "source": "task",
+      "created_at": "2026-01-01T22:04:58.447181"
+    }
+  ],
+  "user_levels": {
+    "testuser": {
+      "user_id": "testuser",
+      "total_xp": 600,
+      "level": 3,
+      "current_level_xp": 218,
+      "title": "Novice",
+      "multiplier": 1.0
+    }
+  },
+  "next_transaction_id": 7
+}

@@ -1,0 +1,18 @@
+{
+    "storage_path": "data/tasks.json",
+    "backup_path": "data/backups/",
+    "backup_count": 10,
+    "auto_backup": true,
+    "theme": "dark",
+    "show_banner": true,
+    "notifications_enabled": true,
+    "analytics_enabled": true,
+    "pomodoro_work_mins": 25,
+    "pomodoro_break_mins": 5,
+    "current_user": "ar",
+    "multi_user_enabled": false,
+    "password_protected": false,
+    "cloud_sync_enabled": false,
+    "api_server_enabled": false,
+    "api_port": 5000
+}

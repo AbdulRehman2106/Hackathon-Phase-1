@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell:*)",
+      "Bash(git fetch:*)",
+      "Bash(git rev-parse:*)",
+      "Bash(ls -la \"F:\\\\demo\\\\hackathon_2\\\\Phase_1\\\\specs\"\" 2>nul || echo \"specs directory listing not available \")",
+      "Bash(uv add:*)",
+      "Bash(mkdir:*)",
+      "Bash(uv run:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 5 uv run:*)",
+      "Bash(uv run python:*)",
+      "Bash(timeout:*)",
+      "Bash(python -m src.main:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(ipconfig:*)",
+      "Bash(findstr:*)",
+      "Bash(netstat:*)",
+      "Bash(find . -type f -name \"*.py\" -exec grep -l \"mobile\\\\|qr\\\\|MobileServer\" {} ;)",
+      "Bash(gh auth status:*)",
+      "Bash(git remote:*)",
+      "Bash(git add .specify/memory/constitution.md .specify/templates/plan-template.md .specify/templates/spec-template.md .specify/templates/tasks-template.md CLAUDE.md .claude/agents/todo-cli-master-agent.md .claude/settings.local.json .env.example .gitignore README.md config/ data/ docs/ history/ pyproject.toml specs/ src/ uv.lock)"
+    ]
+  }
+}
